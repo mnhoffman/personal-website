@@ -17,7 +17,7 @@ No frameworks, no build step. Four files do all the work:
 
 ## Editing the words
 
-Open **`/edit/`** on the live site (`https://mnhoffman.github.io/personal-website/edit/`).
+Open **`/edit/`** on the live site (`https://madeleinehoffman.com/edit/`).
 It shows every piece of text on the site with a Markdown toolbar and a
 live preview, and **Publish** commits the change straight to `main`;
 GitHub Pages picks it up within a minute or two.
@@ -101,9 +101,13 @@ go by in two minutes, add `?cycle=120`.
 
 Every merge into `main` republishes the site automatically.
 
-To serve it at `https://mnhoffman.github.io/` instead, rename the
-repository to `mnhoffman.github.io`. To use a custom domain, add it under
-**Settings → Pages → Custom domain** and point your DNS at GitHub.
+The site is served at **https://madeleinehoffman.com**; the old
+`mnhoffman.github.io/personal-website/` address redirects there. The
+domain is set under **Settings → Pages → Custom domain**, which keeps it
+in the `CNAME` file at the root of the repository: don't delete that
+file. DNS is on Cloudflare: four `A` records on `@` (185.199.108–111.153)
+and a `CNAME` from `www` to `mnhoffman.github.io`, all **DNS only** (grey
+cloud), never proxied, or GitHub can't renew the HTTPS certificate.
 
 The `.nojekyll` file tells Pages to publish the files exactly as they are.
 
